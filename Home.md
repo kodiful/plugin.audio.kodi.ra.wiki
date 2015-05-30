@@ -2,6 +2,8 @@
 
 [NHKラジオ（らじる★らじる）](http://www.nhk.or.jp/radiru/)、[民放ラジオ（radiko.jp）](http://radiko.jp)、[コミュニティサイマルラジオ（CSRA.fm）](http://csra.fm)がカバーする100以上のインターネットラジオ放送局を聴くことができるKodiアドオンです。
 
+![KodiRa](http://kodiful.com/misc/kodira-full.png)
+
 初回起動時には、KodiRaがサポートする100以上のインターネットラジオ放送局がすべて表示されます。アドオン設定画面で、表示する放送局を選択できます。
 
 アドオン設定画面では、以下にしたがって設定してください。
