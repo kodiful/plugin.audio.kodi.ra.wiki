@@ -1,8 +1,7 @@
 ##Kodiアドオン：インターネットラジオクライアント
 
-[NHKラジオ（らじる★らじる）](http://www.nhk.or.jp/radiru/)、[民放ラジオ（radiko.jp）](http://radiko.jp)、[コミュニティサイマルラジオ（CSRA.fm）](http://csra.fm)が提供する100局以上のインターネットラジオ放送局を聴くことができるKodiアドオンです。
+[NHKラジオ（らじる★らじる）](http://www.nhk.or.jp/radiru/)、[民放ラジオ（radiko.jp）](http://radiko.jp)、[コミュニティサイマルラジオ（csra.fm）](http://csra.fm)、[インターネットサイマルラジオ（jcbasimul.com）](http://www.jcbasimul.com)が提供する100局以上のインターネットラジオ放送局を聴くことができるKodiアドオンです。
 
 ####[1.ホーム画面](1.ホーム画面)
 
 ####[2.アドオン設定](2.アドオン設定)
-
