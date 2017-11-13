@@ -1,4 +1,4 @@
-## Kodiアドオン：インターネットラジオクライアント
+## Kodiアドオン：ネットラジオクライアント
 
 [NHKラジオ/民放ラジオ（radiko.jp）](http://radiko.jp)、[コミュニティサイマルラジオ（CSRA.fm）](http://csra.fm)、[インターネットサイマルラジオ（jcbasimul.com）](http://www.jcbasimul.com)が提供する200局以上のインターネットラジオ放送局を聴いたり、番組単位でファイル保存できるKodiアドオンです。
 
