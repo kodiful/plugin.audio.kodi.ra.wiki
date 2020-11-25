@@ -5,11 +5,12 @@
 
 ### Kodi v17 Krypton での利用
 
-Kodi v17 Kryptonで利用する場合は、二つのアドオン _InputStream Adaptive_ と _RTMP Input_ をそれぞれ有効にしてください。
+Kodi v17 Kryptonで利用する場合は、デフォルトで無効とされている二つのアドオン _InputStream Adaptive_ と _RTMP Input_ をそれぞれ有効にしてください。
 
 ### Kodi v18 Leia での利用
 
-Kodi v18 Leiaで利用する場合は、二つのアドオン InputStream Adaptive (inputstream.adaptive) と RTMP Input (inputstream.rtmp) のインストールが必要です。各OS用のアドオンは[こちら](https://mirrors.kodi.tv/addons/leia/)からダウンロードできます。
+Kodi v18 Leiaで利用する場合は、二つのアドオン InputStream Adaptive (inputstream.adaptive) と RTMP Input (inputstream.rtmp) のインストールが必要です。
+各OS用のアドオンは[こちら](https://mirrors.kodi.tv/addons/leia/)からダウンロードできます。
 
 
 ### 番組表示
