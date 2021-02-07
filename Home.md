@@ -3,16 +3,6 @@
 [NHKラジオ](http://www.nhk.or.jp/radio/)、[民放ラジオ（radiko.jp）](http://radiko.jp)ほかが提供するインターネットラジオ放送局を聴いたり、番組単位でファイル保存できるKodiアドオンです。
 あらかじめ設定されたインターネットラジオ放送局のほか、追加設定することで世界中のインターネットラジオ放送を聴くことができます。
 
-### Kodi v17 Krypton での利用
-
-Kodi v17 Kryptonで利用する場合は、デフォルトで無効とされている二つのアドオン _InputStream Adaptive_ と _RTMP Input_ をそれぞれ有効にしてください。
-
-### Kodi v18 Leia での利用
-
-Kodi v18 Leiaで利用する場合は、二つのアドオン InputStream Adaptive (inputstream.adaptive) と RTMP Input (inputstream.rtmp) のインストールが必要です。
-各OS用のアドオンは[こちら](https://mirrors.kodi.tv/addons/leia/)からダウンロードできます。
-
-
 ### 番組表示
 
 現在時刻の番組情報が自動的に取得され、画面が更新されます。
