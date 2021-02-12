@@ -37,12 +37,6 @@
 
 * [ffmpeg.org](https://ffmpeg.org)
 
-民放ラジオ（radiko.jp）の番組保存のために、 _ffmpeg_ がrtmpe入力に対応している必要があります。
-_ffmpeg_ が対応するプロトコルにrtmpeが含まれることを、
-<pre>
-ffmpeg -protocols
-</pre>
-によって確認してください。
 インストール後、[アドオン設定（番組保存）](5.アドオン設定（番組保存）)で _ffmpeg_ のパスを設定してください。
 
 ### RSSの生成
